@@ -1,0 +1,8 @@
+name: recallshield-ai
+channels:
+  - snowflake
+dependencies:
+  - pandas
+  - numpy
+  - scikit-learn
+  - plotly
